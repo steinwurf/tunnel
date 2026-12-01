@@ -12,7 +12,7 @@
         "name": "poke",
         "resolver": "git",
         "method": "semver",
-        "major": 17,
+        "major": 18,
         "sources": [
             "github.com/steinwurf/poke.git"
         ]
