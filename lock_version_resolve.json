@@ -1,8 +1,8 @@
 {
     "abacus": {
-        "commit_id": "2761617d06945fec60041bc40d32d91eb5c7af7a",
-        "resolver_info": "9.0.0",
-        "sha1": "660facfca3b2b4e7c870318f2d10047b25b6c103",
+        "commit_id": "c400696acfa8a90444d209d6d557d0da4e3acb47",
+        "resolver_info": "10.0.0",
+        "sha1": "00df1042bc30f45a1057250ca2ccd05394b8d2b8",
         "source": "github.com/steinwurf/abacus.git"
     },
     "abseil": {
@@ -71,12 +71,6 @@
         "sha1": "8600eafa3daedc694d3115677da0dda3af6a8633",
         "source": "github.com/google/googletest.git"
     },
-    "libassert-source": {
-        "commit_id": "60667829264ae01241257df7f1c7d6dba668eb9d",
-        "resolver_info": "v2.1.5",
-        "sha1": "650d881b8cb6cc1adf354d47d6353db6ec4fd6a5",
-        "source": "github.com:jeremy-rifkin/libassert.git"
-    },
     "platform": {
         "commit_id": "9dacaa6bba5ff933d126620c073ddfe09e993336",
         "resolver_info": "6.1.0",
@@ -84,9 +78,9 @@
         "source": "github.com/steinwurf/platform.git"
     },
     "poke": {
-        "commit_id": "87382bb55cba4d0b3d5b573b83f4b1c8352a4e14",
-        "resolver_info": "17.3.0",
-        "sha1": "26bfb0923f6668c93d72f6955e9f39d3dba0ce01",
+        "commit_id": "c0041c6f9d2770c2fc77c9ce3d48ac6c7c1c9aed",
+        "resolver_info": "18.0.1",
+        "sha1": "edddeb113de82acf4fcb53eb25c7b89b885c4614",
         "source": "github.com/steinwurf/poke.git"
     },
     "protobuf": {
@@ -114,21 +108,15 @@
         "source": "github.com/flagarde/source_location.git"
     },
     "toolchains": {
-        "commit_id": "4874350653689f06062b9da1ba5179f54d69f9ad",
-        "resolver_info": "1.2.0",
+        "commit_id": "2200158cdc69c6de18d835b9b255867c946ad845",
+        "resolver_info": "1.5.1",
         "sha1": "443cb23b0570dffd39283d8679ec393ed809302f",
         "source": "github.com/steinwurf/cmake-toolchains.git"
     },
     "verify": {
-        "commit_id": "afd1e65274b32c83c82d8949a958ca9748c9bbc7",
-        "resolver_info": "6.2.0",
-        "sha1": "fed379602b6ea7bd611fc249daffa11b9e593800",
+        "commit_id": "e2037bb5ba6790603a2109db141a3c00255279f1",
+        "resolver_info": "7.1.1",
+        "sha1": "0ba276173d789fe8ca0e0ca9ae115308a0f4b5f3",
         "source": "github.com/steinwurf/verify.git"
-    },
-    "zlib-source": {
-        "commit_id": "51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf",
-        "resolver_info": "51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf",
-        "sha1": "33283130debb8bf95a98929ff6cadd5bd9cb6a92",
-        "source": "github.com/madler/zlib.git"
     }
 }
