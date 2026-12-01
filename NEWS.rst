@@ -6,6 +6,10 @@ every change, see the Git log.
 
 Latest
 ------
+* tbd
+
+22.0.0
+------
 * Major: Update poke to version 18, which uses verify version 7.
 * Minor: Remove the GCC Oldest and Clang Oldest CI builds.
 

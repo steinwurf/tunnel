@@ -10,7 +10,7 @@ import os.path
 from waflib.Build import BuildContext
 
 APPNAME = "tunnel"
-VERSION = "21.0.1"
+VERSION = "22.0.0"
 
 
 def options(ctx):
